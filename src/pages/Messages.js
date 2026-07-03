@@ -1,6 +1,4 @@
 import { useState } from "react";
-import MainLayout from "../layout/MainLayout";
-
 export default function Messages() {
   const [message, setMessage] = useState("");
   const [messages, setMessages] = useState([]);
@@ -20,7 +18,7 @@ export default function Messages() {
   };
 
   return (
-    <MainLayout>
+    <>
       <h2>Messages</h2>
 
       <div className="card">
@@ -41,6 +39,6 @@ export default function Messages() {
       <button onClick={sendMessage}>
         Send
       </button>
-    </MainLayout>
+    </>
   );
 }
